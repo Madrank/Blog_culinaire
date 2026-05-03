@@ -1,0 +1,26 @@
+# Dépendances
+node_modules/
+.pnp/
+.pnp.js
+
+# Build
+dist/
+build/
+.vite/
+
+# Environnement & Secrets
+.env
+.env.local
+.env.production
+.env.*.local
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+npm-debug.log*
+
+# Docker
+mongo-data/
